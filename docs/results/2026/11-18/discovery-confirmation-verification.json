@@ -1,0 +1,44 @@
+{
+  "schema": "gen-3660-browser-discovery-confirmation-v1",
+  "notionBriefRevision": "2026-11-18T19:22:31.692Z",
+  "scope": "Actual Browser QA request handler using scripted decisions and an instrumented fictional browser.",
+  "command": "env -i PATH=\"$PATH\" NODE_ENV=test node --test test/trajectory.test.mjs",
+  "testsPassed": 20,
+  "mixedRun": {
+    "storedReplays": 100,
+    "discoveries": 3,
+    "distinctDiscoveryConfirmations": 2,
+    "peakActiveContexts": 4,
+    "oldTotalOpenedContexts": 106,
+    "currentTotalOpenedContexts": 105,
+    "storedReplayOrderPreserved": true
+  },
+  "identicalDiscoveries": {
+    "discoveriesPerRun": 3,
+    "freshConfirmationsPerRun": 1,
+    "oldTotalOpenedContextsOnFailure": 6,
+    "currentTotalOpenedContextsOnFailure": 4,
+    "failedConfirmationsReportedWithStepThree": 3,
+    "draftsSavedOnFailure": 0,
+    "draftsSavedAfterVerifyingInNewRun": 1,
+    "duplicateDiscoveriesOnSuccess": 2
+  },
+  "disconnect": {
+    "sharedConfirmationContextClosed": true,
+    "allOpenedContextsClosed": true,
+    "draftsSaved": 0
+  },
+  "sourceSha256": {
+    "src/app.mjs": "25dee48f8363fbbb3d16c26451e2daf7d7881850aaa7e4effaa913470fde2c36",
+    "src/qa.mjs": "0d05d76e309d82fa860c7c36e6485bd01066174fdb02830c35d08a9f333a234a",
+    "test/trajectory.test.mjs": "5787036fbfd4d25dc2ea3c62512f3c98b2ba924f59899314f1b3479ed211e2b1",
+    "package-lock.json": "95979c606d715aabd90cfd582f71d8f5850e8dc093981c764504c1e280967895"
+  },
+  "storage": {
+    "preflightFreeGiB": 16.7,
+    "requiredGiB": 30,
+    "standingException": "../../../../../lab/docs/runbooks/lab-storage-exceptions.md",
+    "scope": "Existing dependencies, in-memory fixtures, and disposable suite directories removed during test teardown."
+  },
+  "remainingVerification": ["Playwright on an approved staging origin", "Live discovery model behavior"]
+}

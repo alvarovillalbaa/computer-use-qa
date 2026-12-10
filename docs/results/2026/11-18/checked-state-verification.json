@@ -1,0 +1,34 @@
+{
+  "schema": "gen-3660-browser-checked-state-verification-v1",
+  "date": "2026-11-18",
+  "sourceSha256": {
+    "src/qa.mjs": "dabb9548f226c6ffe594e6fd92d428eebcc2c455ad5b8d156e39c5c91ea622f2",
+    "src/app.mjs": "c56cf0cbea963e3d460a827378199ce8fcb5d240b2f9fa79f79fafc923ead4dc",
+    "test/trajectory.test.mjs": "750fe0b5447458a2f49a822c231659fe7fcb5c59d70b72635fac42d1dc4e6e49"
+  },
+  "scope": "Real request handlers with an instrumented browser interface and a scripted planner. Checked-state role support confirmed in the installed Playwright selector and type declarations.",
+  "checks": {
+    "priorImplementation": "Rejected assert-checked as an unknown action",
+    "testsPassed": 15,
+    "syntaxChecksPassed": 2,
+    "invalidRoleAndNonBooleanRejected": true,
+    "uncheckRejectedForRadio": true,
+    "freshDiscoveryReplayPassed": true,
+    "checkedAndUncheckedValuesStored": true,
+    "storedReplaySteps": 6,
+    "delayedSwitchStatePassed": true,
+    "missingSwitchUpdateFailedAtStep": 6,
+    "scriptedProposalsDuringDiscovery": 7,
+    "newProposalsDuringStoreAndReplay": 0,
+    "contextsClosed": 5,
+    "liveProviderRequests": 0
+  },
+  "storage": {
+    "freeGiBAtPreflight": 13.9,
+    "requiredGiBAtPreflight": 30.0,
+    "standingException": "../../../../../lab/docs/runbooks/lab-storage-exceptions.md",
+    "scope": "Temporary suite data for fixture checks using the existing dependencies",
+    "fixtureRemoved": true
+  },
+  "remainingVerification": ["Browser QA discovery and replay through Playwright on an approved staging target"]
+}

@@ -1,0 +1,87 @@
+{
+  "schema": "browser-qa-operator-stop-verification-v1",
+  "baseline": {
+    "expectedStopEndpointMissing": true,
+    "httpStatus": 404
+  },
+  "verification": {
+    "packageTestsPassed": 27,
+    "requiresExactRunIdAndTarget": true,
+    "wrongIdOrTargetDidNotCancel": true,
+    "secondRunRejectedUntilFirstBrowserClosed": true,
+    "stoppedRunReceipt": {
+      "cancelled": true
+    },
+    "existingSuiteRetained": true,
+    "providerNetworkRequests": 0,
+    "sourceSha256": {
+      "src/app.mjs": "036517a8bdb1f5c29a76f745b8322c81c00345e521b01632eeb3ee4d12749d20",
+      "web/app.js": "d320eeddacb43ed25c322ba6f5530804c8daffe08af2d92351bd68df1149f32f",
+      "web/index.html": "150b5d08cf04eaf014dbea4e533f2859a2a0f10c5473fa8307c356bad824e8d5",
+      "test/trajectory.test.mjs": "4df48ad139f9dcc085f719b702f9d09dd25d12c9e43cb527de3a5bb52301987d",
+      "scripts/verify-native.mjs": "fdb99db4336971edac20cecb6ef5d505cf18033f98fd63b0001bdc63c2b84ecf"
+    }
+  },
+  "native": {
+    "chromium": "157.0.8103.79",
+    "discoveredDrafts": 3,
+    "modelRequests": 33,
+    "initialDiscoveryModelRequests": 20,
+    "recoveredMatchCounts": [
+      0,
+      0,
+      2,
+      2,
+      2
+    ],
+    "mixedDuplicateCount": 1,
+    "serverErrorNavigationFailureStep": 2,
+    "healthyDiscoveryCompletedAlongsideServerError": true,
+    "serverErrorOpeningStoppedBeforeDiscovery": true,
+    "iframeServerErrorResponses": 1,
+    "exactTextFailureStep": 3,
+    "savedValueReplayPassed": true,
+    "scopedActionsRetainedInStoredTrajectory": true,
+    "ambiguousScopeFailureStep": 1,
+    "ambiguousStateActionsRejected": [
+      "assert-checked",
+      "assert-selected"
+    ],
+    "wrongFormOutcomeFailureStep": 4,
+    "resetValueFailureStep": 6,
+    "replayAndReviewProviderRequests": 0,
+    "stoppedProposals": 3,
+    "cancelledDraftsSaved": 0,
+    "replayPassedAfterStop": true,
+    "appBrowsers": 21,
+    "openedContexts": 33,
+    "closedContexts": 33,
+    "peakContexts": 4,
+    "disposableDataRemoved": true
+  },
+  "recordedReplay": {
+    "archive": "docs/results/2026/11-18/browser-qa-live.json",
+    "archiveSha256": "4b30bc90d2af8db0a26736a49c63fff0260d8123374aba8382e59599dd0796f5",
+    "model": "gpt-6.2-sol",
+    "matchedByGoalPathHistory": 11,
+    "reproducedDrafts": 3,
+    "storedReplaysPassed": 3,
+    "negativeSearchFailedAt": 3,
+    "remainingAfterDiscard": 2,
+    "providerNetworkRequests": 0,
+    "recordedRepliesUsed": 11,
+    "matchingSnapshotHashes": 0,
+    "matchingRequestBodyHashes": 0,
+    "openedContexts": 19,
+    "closedContexts": 19,
+    "peakContexts": 3,
+    "scratchRemoved": true
+  },
+  "storage": {
+    "freeGiB": 11.5,
+    "requiredGiB": 30.1,
+    "scratchLimitGiB": 0.1,
+    "scratchRemoved": true,
+    "standingAuthorization": "../../../../../lab/docs/runbooks/lab-storage-exceptions.md"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema": "gen-3660-browser-qa-native-loopback-v1",
+  "scope": "Browser QA frontend and HTTP handlers with installed Playwright and sandboxed Chrome, two loopback origins, disposable trajectory storage, and scripted Responses API replies.",
+  "browserVersion": "157.0.8103.79",
+  "packageTestsPassed": 24,
+  "nativeVerification": {
+    "discoveredDrafts": 3,
+    "initialDiscoveryModelRequests": 14,
+    "totalScriptedModelRequests": 19,
+    "recoveredControlMatchCounts": [0, 2],
+    "mixedDuplicateCount": 1,
+    "wrongRefinementRejectedAtStep": 3,
+    "validRefinementAndStoragePassed": true,
+    "storedReplayPassedWithHiddenAndVisibleExactMatches": true,
+    "hiddenExactMatchAndVisiblePartialMatchFailedAtStep": 3,
+    "discardedTrajectoryExcludedFromReplay": true,
+    "newModelRequestsDuringReviewAndReplayOnly": 0,
+    "applicationBrowsers": 8,
+    "openedApplicationContexts": 14,
+    "closedApplicationContexts": 14,
+    "peakApplicationContexts": 3,
+    "disposableDataRemoved": true
+  },
+  "sourceSha256": {
+    "scripts/verify-native.mjs": "d68c6e5d48c275bbc706815a685afc882ff84697199d5f946b73c3510063c0b7",
+    "src/qa.mjs": "3cab2d43363221e9f6004147b3a9f83ab275484dbc2c3fda6707c84fd0d0071c",
+    "src/app.mjs": "25dee48f8363fbbb3d16c26451e2daf7d7881850aaa7e4effaa913470fde2c36",
+    "web/app.js": "71656a863cc6e46dac8a4a8b6aee532b70aa3275861e419e160c92f74cedc7a5",
+    "web/index.html": "cd97af63aefb513c69dcf76db4600158690e5c5afb7b599aac60e144ef9bbaa1",
+    "package-lock.json": "95979c606d715aabd90cfd582f71d8f5850e8dc093981c764504c1e280967895"
+  },
+  "storage": {
+    "preflightFreeGiB": 13.7,
+    "preflightRequiredGiB": 31.0,
+    "scope": "Installed Playwright and Chrome, sequential disposable browser launches and one removed test suite directory.",
+    "standingException": "../../../../../lab/docs/runbooks/lab-storage-exceptions.md"
+  },
+  "externalProviderRequests": 0,
+  "remainingVerification": ["Native Playwright discovery and stored replay against an approved staging origin"]
+}

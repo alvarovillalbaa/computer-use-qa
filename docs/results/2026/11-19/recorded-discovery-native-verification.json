@@ -1,0 +1,32 @@
+{
+  "schema": "browser-qa-native-recorded-discovery-v1",
+  "scope": "Current Browser QA handlers and sandboxed Playwright Chrome against a reconstructed Cedar Atlas site on loopback.",
+  "comparison": "The stored response projections were matched by goal, path, and action history. Current snapshots and request bodies have different hashes from the archived instrumented run.",
+  "archive": "docs/results/2026/11-18/browser-qa-live.json",
+  "archiveSha256": "4b30bc90d2af8db0a26736a49c63fff0260d8123374aba8382e59599dd0796f5",
+  "model": "gpt-6.2-sol",
+  "matchedByGoalPathHistory": 11,
+  "reproducedDrafts": 3,
+  "storedReplaysPassed": 3,
+  "negativeSearchFailedAt": 3,
+  "remainingAfterDiscard": 2,
+  "providerNetworkRequests": 0,
+  "recordedRepliesUsed": 11,
+  "matchingSnapshotHashes": 0,
+  "matchingRequestBodyHashes": 0,
+  "openedContexts": 19,
+  "closedContexts": 19,
+  "peakContexts": 3,
+  "scratchRemoved": true,
+  "sourceSha256": {
+    "scripts/verify-recorded-discovery.mjs": "171cdfd0ba4d21d0f8b10eb57756b3064ce8eac6391139f41f71a89dd6427d09",
+    "src/qa.mjs": "af1f824934b3b6c5a4f75fa9848cdea37178f686cda6402766c49203a7f2411f",
+    "src/app.mjs": "254bfb522a4cc582ba4ee4d028068cbc9caaf077b713d80d1f09c5f0061dfdd6"
+  },
+  "storage": {
+    "measuredFreeGiB": 15,
+    "requiredGiBIncludingReserve": 31,
+    "standingException": "../../../../../lab/docs/runbooks/lab-storage-exceptions.md"
+  },
+  "remainingVerification": "Discovery and replay against an approved staging account with current provider responses."
+}

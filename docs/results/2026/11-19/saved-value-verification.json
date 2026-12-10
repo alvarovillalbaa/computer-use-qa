@@ -1,0 +1,54 @@
+{
+  "schema": "gen-3660-browser-qa-assert-value-v1",
+  "scope": "Sandboxed Chrome over loopback with the actual Browser QA UI and handlers, a fictional settings form, disposable trajectory storage, and scripted discovery responses.",
+  "packageTestsPassed": 25,
+  "nativeVerification": {
+    "chromium": "157.0.8103.79",
+    "discoveredDrafts": 3,
+    "modelRequests": 22,
+    "initialDiscoveryModelRequests": 17,
+    "recoveredMatchCounts": [
+      0,
+      2
+    ],
+    "mixedDuplicateCount": 1,
+    "exactTextFailureStep": 3,
+    "savedValueReplayPassed": true,
+    "resetValueFailureStep": 6,
+    "replayAndReviewProviderRequests": 0,
+    "appBrowsers": 11,
+    "openedContexts": 17,
+    "closedContexts": 17,
+    "peakContexts": 3,
+    "disposableDataRemoved": true
+  },
+  "valueControl": {
+    "role": "textbox",
+    "name": "Reading room alias",
+    "expectedLiteral": "Cobalt Annex ",
+    "exactComparisonIncludesWhitespace": true,
+    "assertionVerifiedReplacementField": true,
+    "unchangedSuccessMessage": "Preferences saved.",
+    "resetFieldKeptExpectedDefaultValue": true,
+    "passingTrajectoryStoredAndReplayed": true
+  },
+  "sourceSha256": {
+    "src/qa.mjs": "45c213d0c17463e5c19e67adae809e47d11232e1aa3157b0de9cc771ab648851",
+    "src/app.mjs": "25dee48f8363fbbb3d16c26451e2daf7d7881850aaa7e4effaa913470fde2c36",
+    "scripts/verify-native.mjs": "8ecf404ff6a075934e4e5dcc8a63a9e42716db85b884cc69ccf99b499be28888",
+    "test/trajectory.test.mjs": "e969ef4d3fb8a21796696b0c2a1884dce4d9d4b0e80476bf63fbcda4cf4be9d4",
+    "web/app.js": "71656a863cc6e46dac8a4a8b6aee532b70aa3275861e419e160c92f74cedc7a5",
+    "web/index.html": "cd97af63aefb513c69dcf76db4600158690e5c5afb7b599aac60e144ef9bbaa1",
+    "package-lock.json": "95979c606d715aabd90cfd582f71d8f5850e8dc093981c764504c1e280967895"
+  },
+  "storage": {
+    "preflightFreeGiB": 12.6,
+    "preflightRequiredGiB": 31,
+    "standingException": "../../../../../lab/docs/runbooks/lab-storage-exceptions.md",
+    "scope": "Installed browser dependencies and a disposable local suite. The verifier closed all browser contexts and removed the suite."
+  },
+  "externalProviderRequests": 0,
+  "remainingVerification": [
+    "Replay on an approved staging site"
+  ]
+}

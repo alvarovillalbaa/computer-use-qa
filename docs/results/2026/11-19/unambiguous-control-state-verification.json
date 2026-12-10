@@ -1,0 +1,75 @@
+{
+  "schema": "browser-qa-unambiguous-state-verification-v1",
+  "scope": "Actual Browser QA UI and handlers against a fictional library on loopback with sandboxed Chrome and scripted discovery.",
+  "runtime": "Node 26.8.2",
+  "packageChecks": {
+    "command": "node --test test/trajectory.test.mjs",
+    "passed": 26,
+    "failed": 0,
+    "skipped": 0
+  },
+  "baselineAmbiguousReplays": [
+    {
+      "action": "assert-checked",
+      "result": {
+        "passed": true,
+        "checkedSteps": 1
+      }
+    },
+    {
+      "action": "assert-selected",
+      "result": {
+        "passed": true,
+        "checkedSteps": 1
+      }
+    }
+  ],
+  "verification": {
+    "rejectedAmbiguousEditsAtStep": 1,
+    "sameStateAssertionsPassedWithNamedForm": true,
+    "selectionWaitedForControlToReturnAfterRerender": true,
+    "discoveryRecoveredFromAmbiguousSelectionAssertion": true
+  },
+  "nativeVerification": {
+    "chromium": "157.0.8103.79",
+    "discoveredDrafts": 3,
+    "modelRequests": 25,
+    "initialDiscoveryModelRequests": 20,
+    "recoveredMatchCounts": [
+      0,
+      0,
+      2,
+      2,
+      2
+    ],
+    "mixedDuplicateCount": 1,
+    "exactTextFailureStep": 3,
+    "savedValueReplayPassed": true,
+    "scopedActionsRetainedInStoredTrajectory": true,
+    "ambiguousScopeFailureStep": 1,
+    "ambiguousStateActionsRejected": [
+      "assert-checked",
+      "assert-selected"
+    ],
+    "wrongFormOutcomeFailureStep": 4,
+    "resetValueFailureStep": 6,
+    "replayAndReviewProviderRequests": 0,
+    "appBrowsers": 17,
+    "openedContexts": 23,
+    "closedContexts": 23,
+    "peakContexts": 3,
+    "disposableDataRemoved": true
+  },
+  "liveProviderRequests": 0,
+  "sourceSha256": {
+    "src/qa.mjs": "af1f824934b3b6c5a4f75fa9848cdea37178f686cda6402766c49203a7f2411f",
+    "test/trajectory.test.mjs": "c1e999d7220ae4698a6bcb1269d18a0aa65e6219cab07b6b7108e2a92915bfbd",
+    "scripts/verify-native.mjs": "e60e02a8fb314375748c9a7f2f6549fcfc49c7b350ad0ef80dbd8e7bf6a83633"
+  },
+  "storage": {
+    "freeGiBBeforeChecks": 15.3,
+    "requiredGiBIncludingReserve": 31,
+    "standingException": "../../../../../lab/docs/runbooks/lab-storage-exceptions.md"
+  },
+  "remainingVerification": "Discovery and stored replay on an approved staging origin."
+}

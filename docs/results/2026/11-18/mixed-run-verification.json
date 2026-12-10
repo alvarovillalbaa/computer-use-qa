@@ -1,0 +1,46 @@
+{
+  "schema": "gen-3660-browser-qa-mixed-run-v1",
+  "project": "Browser QA",
+  "date": "2026-11-18",
+  "scope": "Actual request handler with a temporary 100-trajectory suite, an instrumented browser, and scripted discovery proposals. Cancellation used Node HTTP over an in-memory connection.",
+  "before": {
+    "storedReplaysBeforeEachFirstDiscoveryProposal": [100, 100, 100]
+  },
+  "after": {
+    "discoveriesStartedBeforeStoredSuiteFinished": 3,
+    "storedReplayProgressWhileDiscoveryProposalsWaited": true,
+    "peakActiveBrowserContexts": 4,
+    "storedReplayResultsInSuiteOrder": 100,
+    "discoveryFailures": 0,
+    "duplicateDiscoveriesSkipped": 2,
+    "uniqueDraftsCreated": 1,
+    "replayOnlyNeededNoDiscoveryChooser": true
+  },
+  "cancellation": {
+    "activeDiscoveryRequestsAborted": 3,
+    "activeStoredReplayCancelled": true,
+    "browserContextsClosed": 4,
+    "queuedReplaySkipped": true,
+    "storedSuitePreserved": true,
+    "nextReplayOnlyRunPassed": 2
+  },
+  "sourceSha256": {
+    "src/app.mjs": "b86531f6e9856d08b1b27d29c7cec6c001c4a1d2674966760ca592470b7e7a86",
+    "src/qa.mjs": "a7a6952cc9a1c89b12293152221cadf5373143df78a47ce9ae57e58d44002adc",
+    "test/trajectory.test.mjs": "6362641b7da8b6ff7a2fd8ee59154320950c28fb6c2f868e2ecc0c070b5c2481"
+  },
+  "checks": {
+    "packageTestsPassed": 16,
+    "independentTargetedRepeatsPassed": 3,
+    "syntaxChecksPassed": 2,
+    "liveProviderRequests": 0,
+    "listeningSockets": 0
+  },
+  "storage": {
+    "freeGiBAtPreflight": 19.1,
+    "requiredGiBAtPreflight": 30.0,
+    "standingException": "../../../../../lab/docs/runbooks/lab-storage-exceptions.md",
+    "scope": "Temporary suite fixtures for the local tests and this verification receipt."
+  },
+  "remainingVerification": ["Full Playwright discovery and replay on an approved staging origin"]
+}

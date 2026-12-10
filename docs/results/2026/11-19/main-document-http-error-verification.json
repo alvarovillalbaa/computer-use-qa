@@ -1,0 +1,75 @@
+{
+  "schema": "browser-qa-main-document-http-errors-v1",
+  "boundary": "loopback Chrome with scripted and archived discovery responses",
+  "beforeChange": {
+    "mainDocumentStatus": 503,
+    "replayPassed": true
+  },
+  "browserQaChecksPassed": 26,
+  "native": {
+    "chromium": "157.0.8103.79",
+    "discoveredDrafts": 3,
+    "modelRequests": 30,
+    "initialDiscoveryModelRequests": 20,
+    "recoveredMatchCounts": [
+      0,
+      0,
+      2,
+      2,
+      2
+    ],
+    "mixedDuplicateCount": 1,
+    "serverErrorNavigationFailureStep": 2,
+    "healthyDiscoveryCompletedAlongsideServerError": true,
+    "serverErrorOpeningStoppedBeforeDiscovery": true,
+    "iframeServerErrorResponses": 1,
+    "exactTextFailureStep": 3,
+    "savedValueReplayPassed": true,
+    "scopedActionsRetainedInStoredTrajectory": true,
+    "ambiguousScopeFailureStep": 1,
+    "ambiguousStateActionsRejected": [
+      "assert-checked",
+      "assert-selected"
+    ],
+    "wrongFormOutcomeFailureStep": 4,
+    "resetValueFailureStep": 6,
+    "replayAndReviewProviderRequests": 0,
+    "appBrowsers": 19,
+    "openedContexts": 28,
+    "closedContexts": 28,
+    "peakContexts": 3,
+    "disposableDataRemoved": true
+  },
+  "recorded": {
+    "archive": "docs/results/2026/11-18/browser-qa-live.json",
+    "archiveSha256": "4b30bc90d2af8db0a26736a49c63fff0260d8123374aba8382e59599dd0796f5",
+    "model": "gpt-6.2-sol",
+    "matchedByGoalPathHistory": 11,
+    "reproducedDrafts": 3,
+    "storedReplaysPassed": 3,
+    "negativeSearchFailedAt": 3,
+    "remainingAfterDiscard": 2,
+    "providerNetworkRequests": 0,
+    "recordedRepliesUsed": 11,
+    "matchingSnapshotHashes": 0,
+    "matchingRequestBodyHashes": 0,
+    "openedContexts": 19,
+    "closedContexts": 19,
+    "peakContexts": 3,
+    "scratchRemoved": true
+  },
+  "sourceSha256": {
+    "src/qa.mjs": "0c7352e704b819512fda129fe9de73ce1b8adad7dad48acb88436ae1e84762c9",
+    "src/app.mjs": "254bfb522a4cc582ba4ee4d028068cbc9caaf077b713d80d1f09c5f0061dfdd6",
+    "web/app.js": "952345bc6d11eb0b49eb9269f99ed9eff56dde53498301d6f2862e65d84b6510",
+    "scripts/verify-native.mjs": "8e25b28fc12e7e481bbbff45cd69ce289b31ddf63b7f17ad352664978be0534f",
+    "scripts/verify-recorded-discovery.mjs": "171cdfd0ba4d21d0f8b10eb57756b3064ce8eac6391139f41f71a89dd6427d09"
+  },
+  "storage": {
+    "freeGib": 14.7,
+    "requiredGib": 30.1,
+    "existingBrowserReused": true,
+    "temporaryResourcesRemoved": true,
+    "exception": "../../../../../lab/docs/runbooks/lab-storage-exceptions.md"
+  }
+}

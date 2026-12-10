@@ -1,0 +1,33 @@
+{
+  "schema": "gen-3660-browser-qa-control-recovery-v1",
+  "scope": "Discovery and replay with instrumented browser contexts, scripted Responses API replies, and the actual request handler and frontend rendering script.",
+  "testsPassed": 23,
+  "discovery": {
+    "zeroMatchedControls": 0,
+    "ambiguousMatchedControls": 2,
+    "invalidControlsReceivedZeroInteractions": true,
+    "priorCompletedStepSurvivedBothRevisions": true,
+    "revisedTrajectoryPassedFreshReplay": true,
+    "cancellationDuringLookupClosedContextBeforeDispatch": true,
+    "dispatchedInteractionWithUnknownOutcomeWasAttemptedOnce": true,
+    "providerReceivedExactMatchCountInFeedback": true,
+    "repeatedUnavailableControlStoppedAtProposalLimit": 12,
+    "frontendReportedNoUniqueMatch": true
+  },
+  "sourceSha256": {
+    "src/qa.mjs": "e75b111984b3824c092c6523a0e3ff6ade80842c49dd1a0d73501428f3308972",
+    "src/app.mjs": "25dee48f8363fbbb3d16c26451e2daf7d7881850aaa7e4effaa913470fde2c36",
+    "web/app.js": "71656a863cc6e46dac8a4a8b6aee532b70aa3275861e419e160c92f74cedc7a5",
+    "test/trajectory.test.mjs": "0e17812b676c075d07c2d6ba88abe2ee32b1a6cc55eb4658d80dc767fafa8ee1",
+    "package-lock.json": "95979c606d715aabd90cfd582f71d8f5850e8dc093981c764504c1e280967895"
+  },
+  "storage": {
+    "preflightFreeGiB": 11.8,
+    "preflightRequiredGiB": 30.0,
+    "scope": "Existing dependencies, instrumented browser contexts and disposable suite directories removed by test teardown.",
+    "standingException": "../../../../../lab/docs/runbooks/lab-storage-exceptions.md"
+  },
+  "reference": "https://playwright.dev/docs/api/class-locator#locator-count",
+  "externalProviderRequests": 0,
+  "remainingVerification": ["Discovery and stored replay using a native Playwright browser on an approved staging origin"]
+}

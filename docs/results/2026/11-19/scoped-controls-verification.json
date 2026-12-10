@@ -1,0 +1,64 @@
+{
+  "schema": "browser-qa-scoped-controls-verification-v1",
+  "scope": "Actual Browser QA UI and request handlers against a fictional library, using sandboxed Chrome and scripted discovery replies.",
+  "runtime": "Node 26.8.2",
+  "packageChecks": {
+    "command": "node --test",
+    "passed": 26,
+    "failed": 0,
+    "skipped": 0
+  },
+  "syntaxChecksPassed": true,
+  "baselineNormalizationDroppedScope": true,
+  "scopedControl": {
+    "role": "form",
+    "name": "Reading room preferences",
+    "stepsRetainingScope": 6,
+    "recoveredFromDuplicateUnscopedControl": true,
+    "recoveredFromMissingContainer": true,
+    "hiddenContainerIgnored": true,
+    "duplicateVisibleContainerRejectedBeforeInteraction": true,
+    "outcomeInOtherFormRejected": true
+  },
+  "nativeVerification": {
+    "chromium": "157.0.8103.79",
+    "discoveredDrafts": 3,
+    "modelRequests": 24,
+    "initialDiscoveryModelRequests": 19,
+    "recoveredMatchCounts": [
+      0,
+      0,
+      2,
+      2
+    ],
+    "mixedDuplicateCount": 1,
+    "exactTextFailureStep": 3,
+    "savedValueReplayPassed": true,
+    "scopedActionsRetainedInStoredTrajectory": true,
+    "ambiguousScopeFailureStep": 1,
+    "wrongFormOutcomeFailureStep": 4,
+    "resetValueFailureStep": 6,
+    "replayAndReviewProviderRequests": 0,
+    "appBrowsers": 13,
+    "openedContexts": 19,
+    "closedContexts": 19,
+    "peakContexts": 3,
+    "disposableDataRemoved": true
+  },
+  "liveProviderRequests": 0,
+  "sourceSha256": {
+    "src/qa.mjs": "32f12f359a09c729c46dacbc34026d57d8ceec24edc5a86c2837d9ff3802c4a5",
+    "src/app.mjs": "254bfb522a4cc582ba4ee4d028068cbc9caaf077b713d80d1f09c5f0061dfdd6",
+    "web/app.js": "890a32ed37b32f4ef9029822fb2086258f6232d715f8192dc49f1c51f45122b3",
+    "test/trajectory.test.mjs": "ea4b98410ce081dcd5c58ea627aef1b7b0785355d5b64a418be721c3d7468240",
+    "scripts/verify-native.mjs": "632031f4150b0d8921c0bf7243ccc772c47f1c1f0a7af1a78fda9ea1accdcfea",
+    "README.md": "e4fa17002b4865e3a34bb715de3d5337bdf11585ac28231ce96286372a753f48",
+    "package-lock.json": "95979c606d715aabd90cfd582f71d8f5850e8dc093981c764504c1e280967895"
+  },
+  "storage": {
+    "freeGiBBeforeChecks": 15.6,
+    "requiredGiBIncludingReserve": 31,
+    "standingException": "../../../../../lab/docs/runbooks/lab-storage-exceptions.md"
+  },
+  "remainingVerification": "Native Playwright discovery and stored replay on an approved staging site."
+}

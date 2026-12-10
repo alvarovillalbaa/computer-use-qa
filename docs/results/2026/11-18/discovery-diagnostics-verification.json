@@ -1,0 +1,64 @@
+{
+  "schema": "gen-3660-browser-discovery-diagnostics-verification-v1",
+  "workItem": "GEN-3660",
+  "notionBriefRevision": "2026-11-18T19:22:31.692Z",
+  "testCommand": [
+    "node",
+    "--test",
+    "--test-reporter=tap",
+    "test/trajectory.test.mjs"
+  ],
+  "packageTestsPassed": 18,
+  "repeatedTargetedRuns": 3,
+  "sourceSha256": {
+    "src/qa.mjs": "a44d47820ef2e28f6edd23dcc5d056fee553e5f6a29bf014364325a176561d68",
+    "src/app.mjs": "95d3a74a7cde88faa8e97406b90ab1764d8f0fc816a07448ff2add5f4bf46f35",
+    "web/index.html": "cd97af63aefb513c69dcf76db4600158690e5c5afb7b599aac60e144ef9bbaa1",
+    "web/app.js": "f77b827dfb9a38c46bc0429406214a741198c7690bc66eca5e7b49584cde6676",
+    "test/trajectory.test.mjs": "300aaf0837fdaa91746bd68cab505fd3e49d724b1419910bc1d07bcd200a6e3f",
+    "docs/results/2026/11-18/browser-qa-live.json": "4b30bc90d2af8db0a26736a49c63fff0260d8123374aba8382e59599dd0796f5"
+  },
+  "mixedRun": {
+    "requestHandlerStatus": 200,
+    "storedReplaysPassed": 1,
+    "draftsCreated": 0,
+    "mockedModelRequests": 17,
+    "replayOnlyAdditionalRequests": 0,
+    "diagnosticsInGoalOrder": [
+      {
+        "reason": "proposal-limit",
+        "proposals": 12,
+        "completedSteps": 0,
+        "lastFeedback": "assertion-required"
+      },
+      {
+        "reason": "provider",
+        "proposals": 1,
+        "completedSteps": 0
+      },
+      {
+        "reason": "fresh-replay",
+        "proposals": 4,
+        "completedSteps": 3,
+        "failedStep": 3
+      }
+    ],
+    "renderedThroughActualFrontendInSimulatedDom": true,
+    "modelErrorBodyAndPageValuesExcluded": true
+  },
+  "otherFailuresChecked": [
+    "browser",
+    "interaction"
+  ],
+  "checkedHistoricalRefinedSteps": 3,
+  "providerRequests": 0,
+  "listeningSockets": 0,
+  "storage": {
+    "freeGiBAtPreflight": 15.4,
+    "requiredGiBAtPreflight": 30,
+    "dependencyInstalls": 0,
+    "temporaryTestDirectoryRemoved": true,
+    "standingException": "../../../../../lab/docs/runbooks/lab-storage-exceptions.md"
+  },
+  "proofBoundary": "Frontend script and request handlers used an instrumented browser and model replies. A real Playwright launch and approved staging run remain unverified for this source."
+}

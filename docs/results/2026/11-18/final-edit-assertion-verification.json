@@ -1,0 +1,42 @@
+{
+  "schema": "gen-3660-browser-final-edit-assertion-v1",
+  "project": "Browser QA",
+  "date": "2026-11-18",
+  "scope": "Actual HTTP request handler using a temporary suite and an instrumented browser for a fictional search form.",
+  "before": {
+    "refineWithOnlyAnEarlyAssertion": 200
+  },
+  "after": {
+    "refineWithOnlyAnEarlyAssertion": 400,
+    "storeEditedDraftWithOnlyAnEarlyAssertion": 400,
+    "storeOlderDraftWithoutEdits": 400,
+    "storeEditedLegacyTrajectoryWithOnlyAnEarlyAssertion": 400,
+    "browserLaunchesForRejectedRequests": 0,
+    "rejectedRequestsPreservedSuite": true,
+    "storeOlderDraftAfterAddingFinalAssertion": 200,
+    "repeatStoreOfOlderStoredTrajectoryWithoutEdits": 200,
+    "legacyReplay": { "passed": true, "checkedSteps": 3 },
+    "correctedReplay": { "passed": true, "checkedSteps": 4 },
+    "browserContextsOpened": 4,
+    "browserContextsClosed": 4,
+    "discoveryModelCalls": 0
+  },
+  "checks": {
+    "packageTestsPassed": 16,
+    "sourceSyntaxChecksPassed": 2,
+    "listeningSockets": 0,
+    "providerRequests": 0
+  },
+  "sourceSha256": {
+    "src/app.mjs": "8d55913502fc8fc78808a68c76053af72eb848b8adf4c8a8c88740f7e28435f4",
+    "src/qa.mjs": "a7a6952cc9a1c89b12293152221cadf5373143df78a47ce9ae57e58d44002adc",
+    "test/trajectory.test.mjs": "559ef4f70351286e7a119e242c09b3a65c67ae8cfa2730fe0c4545f8a7297f63"
+  },
+  "storage": {
+    "freeGiBAtPreflight": 12.8,
+    "requiredGiBAtPreflight": 30.0,
+    "standingException": "../../../../../lab/docs/runbooks/lab-storage-exceptions.md",
+    "scope": "Temporary suite fixtures for the local tests and the verification receipt. Test teardown removed the temporary directories."
+  },
+  "remainingVerification": ["Full Playwright discovery and replay on an approved staging origin"]
+}

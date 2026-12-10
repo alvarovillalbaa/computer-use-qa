@@ -1,0 +1,41 @@
+{
+  "schema": "gen-3660-browser-hash-route-verification-v1",
+  "date": "2026-11-18",
+  "sourceSha256": {
+    "src/qa.mjs": "93ee0b21f0de3f85f2fc87bf148b50ade26d4f900b3217038d9ea04a2543f36b",
+    "src/app.mjs": "1c9bf54f7e33a4ebc1f801997acfc8ed2f207baa062c788c4c54cc961a1166b7",
+    "test/trajectory.test.mjs": "def2e90b57dc04ecde9b44e000b9becc8090e26652cc8ef13b8115e4f48a138a"
+  },
+  "regression": {
+    "priorImplementation": "Failed after reaching the discovery action limit",
+    "updatedImplementation": "Passed",
+    "automatedTestsPassed": 11
+  },
+  "safari": {
+    "fixtureSha256": "675cbe16bf093e2d803948951463e3712fde582dc37a01d2365c07b86f8a4ee0",
+    "fixtureBytes": 15649,
+    "sourceAdaptation": "Production trajectory module with export keywords removed for the inline script",
+    "browserAdapter": "Native anchor click and hashchange on a local file, mapped to a fictional approved test origin",
+    "hashChanges": 5,
+    "contextsClosed": 5,
+    "scriptedDiscoveryPassed": true,
+    "storedReplayPassed": true,
+    "newModelProposalsDuringReplay": 0,
+    "legacyPathAndQueryPassed": true,
+    "wrongFragmentFailedAtStep": 2,
+    "queryParametersExcludedFromPlannerRouteLabel": true,
+    "tabClosed": true
+  },
+  "storage": {
+    "freeGiB": 16.4,
+    "requiredGiB": 34.0,
+    "scratchBytesBeforeRemoval": 15649,
+    "standingException": "../lab/docs/runbooks/lab-storage-exceptions.md",
+    "scratchRemoved": true
+  },
+  "remainingVerification": [
+    "Default Playwright launch",
+    "Approved staging target",
+    "Live model discovery of a hash route"
+  ]
+}

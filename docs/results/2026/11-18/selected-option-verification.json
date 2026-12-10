@@ -1,0 +1,43 @@
+{
+  "schema": "gen-3660-browser-qa-selected-option-v1",
+  "scope": "Browser QA HTTP handlers and OpenAI request adapter with a scripted provider and instrumented browser contexts.",
+  "testsPassed": 21,
+  "targetedRegressionRerunsPassed": 1,
+  "sourceSha256": {
+    "src/qa.mjs": "49c9e9507aa98677bb7aba766bbed15f65d39c6df75fab45c5a8cf0aa91af8ce",
+    "src/app.mjs": "25dee48f8363fbbb3d16c26451e2daf7d7881850aaa7e4effaa913470fde2c36",
+    "test/trajectory.test.mjs": "c0eb47a0bd8764cee7bb5b6b7cc81e8a2bfd23bab22015b9d33737e28a1b9b69",
+    "package-lock.json": "95979c606d715aabd90cfd582f71d8f5850e8dc093981c764504c1e280967895"
+  },
+  "settingsFixture": {
+    "trajectory": ["Select Cobalt", "Save", "Verify Cobalt stayed selected after rerender"],
+    "providerProposalsWithSyntheticCredentials": 4,
+    "contextsOpenedAndClosed": 6,
+    "discoveryAndFreshReplayPassed": true,
+    "incorrectRefinementFailedAtStep": 3,
+    "failedRefinementPreservedDraft": true,
+    "cleanStorageAndReplayPassed": true,
+    "lostSelectionFailedAtStep": 3,
+    "newProviderProposalsDuringReviewOrReplay": 0,
+    "externalModelRequests": 0
+  },
+  "nativeBrowserProbe": {
+    "fixtureSha256": "2ab8ee90015c26ad2f99c4ac80f7ff37cbc61226dd2b98b4fd81f00f05c2e0c1",
+    "playwrightSelectorEngineSha256": "7fee038c02adcfa8985da14dbbe8e39f4c3c6af72d7c0cf23f3842c06d6bf92f",
+    "safariConnection": "Automation connection timed out",
+    "webKitAttempts": ["Local file navigation timed out", "In-memory navigation timed out"],
+    "nativeResultVerified": false
+  },
+  "storage": {
+    "preflightFreeGiB": 13.1,
+    "preflightRequiredGiB": 30.2,
+    "measuredScratchKiB": 239224,
+    "scope": "Local HTML fixture, Swift probe, and compiler module cache. All task-owned probe files were removed.",
+    "standingException": "../../../../../lab/docs/runbooks/lab-storage-exceptions.md"
+  },
+  "references": [
+    "https://playwright.dev/docs/locators#matching-inside-a-locator",
+    "https://www.w3.org/TR/selectors-4/#checked"
+  ],
+  "remainingVerification": ["Native selector execution in a launchable Playwright browser", "Discovery and replay on an approved staging origin"]
+}

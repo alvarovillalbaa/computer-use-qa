@@ -1,0 +1,662 @@
+{
+  "workItem": "GEN-3660",
+  "target": "https://cedar-atlas.qa.test/",
+  "model": "gpt-6.2-sol",
+  "initial": {
+    "providerResponses": 3,
+    "drafts": 0,
+    "failedDiscoveries": 3,
+    "errors": [
+      {
+        "requestSha256": "06db3978f0a07b78ed2a8de6f9f2428a24e39858ea3b1e432f5a013d32465870",
+        "responseSha256": "ecf2e171318b64e4c0f8e63370f53b30ac7f4ecf822de68896b5d29e1c9e9401",
+        "goal": "Verify a distinctive search, filter, select or content interaction and observe its outcome.",
+        "status": 400,
+        "error": {
+          "type": "invalid_request_error",
+          "parameter": "input",
+          "message": "Response input messages must contain the word 'json' in some form to use 'text.format' of type 'json_object'."
+        }
+      },
+      {
+        "requestSha256": "9d56aa4634a47c5085d128797ab3f03b5f92ba84bbf0f4f9b572037f66b9e5aa",
+        "responseSha256": "ecf2e171318b64e4c0f8e63370f53b30ac7f4ecf822de68896b5d29e1c9e9401",
+        "goal": "Verify that a primary action can be reached from an alternate route and observe a visible outcome.",
+        "status": 400,
+        "error": {
+          "type": "invalid_request_error",
+          "parameter": "input",
+          "message": "Response input messages must contain the word 'json' in some form to use 'text.format' of type 'json_object'."
+        }
+      },
+      {
+        "requestSha256": "dc668030615005051d76f7a99fa0e7d95e122ff31bcf3aae76768d214ee797be",
+        "responseSha256": "ecf2e171318b64e4c0f8e63370f53b30ac7f4ecf822de68896b5d29e1c9e9401",
+        "goal": "Verify one primary navigation journey and its destination.",
+        "status": 400,
+        "error": {
+          "type": "invalid_request_error",
+          "parameter": "input",
+          "message": "Response input messages must contain the word 'json' in some form to use 'text.format' of type 'json_object'."
+        }
+      }
+    ]
+  },
+  "live": {
+    "mode": "live",
+    "target": "https://cedar-atlas.qa.test/",
+    "model": "gpt-6.2-sol",
+    "discover": {
+      "replayed": [],
+      "drafts": [
+        {
+          "id": "d152cbdf-8608-40bb-a01d-59e0357d0c36",
+          "title": "Verify one primary navigation journey and its destination.",
+          "state": "draft",
+          "steps": [
+            {
+              "action": "click",
+              "role": "link",
+              "name": "Browse collections"
+            },
+            {
+              "action": "assert-visible",
+              "role": "heading",
+              "name": "Cedar Atlas collections"
+            }
+          ]
+        },
+        {
+          "id": "19361a13-e0ec-4d0a-bd01-f2bae619287f",
+          "title": "Verify a distinctive search, filter, select or content interaction and observe its outcome.",
+          "state": "draft",
+          "steps": [
+            {
+              "action": "fill",
+              "role": "searchbox",
+              "name": "Collection query",
+              "value": "Cobalt"
+            },
+            {
+              "action": "click",
+              "role": "button",
+              "name": "Find collection"
+            },
+            {
+              "action": "assert-text",
+              "text": "Search matches for Cobalt"
+            }
+          ]
+        },
+        {
+          "id": "b80e4beb-53e1-4b14-a5b7-3c95b6bc2226",
+          "title": "Verify that a primary action can be reached from an alternate route and observe a visible outcome.",
+          "state": "draft",
+          "steps": [
+            {
+              "action": "click",
+              "role": "link",
+              "name": "Browse collections"
+            },
+            {
+              "action": "click",
+              "role": "link",
+              "name": "Plan a fictional visit"
+            },
+            {
+              "action": "assert-visible",
+              "role": "heading",
+              "name": "Visit the Cedar Atlas"
+            }
+          ]
+        }
+      ],
+      "failedDiscoveries": 0,
+      "duplicateDiscoveries": 0
+    },
+    "parallelProviderRequests": 3,
+    "chooserCount": 1,
+    "searchLifecycle": {
+      "invalidRefinementStatus": 400,
+      "originalPreservedAfterError": true,
+      "refinedSteps": [
+        {
+          "action": "fill",
+          "role": "searchbox",
+          "name": "Collection query",
+          "value": "Juniper"
+        },
+        {
+          "action": "click",
+          "role": "button",
+          "name": "Find collection"
+        },
+        {
+          "action": "assert-text",
+          "text": "Search matches for Juniper"
+        }
+      ],
+      "stored": "stored",
+      "replayPassed": true,
+      "requestsAddedByReplayOrReview": 0,
+      "discarded": "discarded",
+      "replayCountAfterDiscard": 0
+    },
+    "counts": {
+      "opened": 6,
+      "closed": 6,
+      "contexts": 10,
+      "released": 10,
+      "fills": 6,
+      "searches": 6,
+      "visits": 2
+    },
+    "provider": {
+      "requests": 11,
+      "failures": 0,
+      "inputTokens": 3211,
+      "outputTokens": 251
+    },
+    "execution": "Actual modelChooser and Browser QA request handlers with an instrumented browser interface. Native fetch failed DNS resolution in the managed shell. An HTTPS client dispatched the exact Responses request bodies and returned the recorded responses.",
+    "receipts": [
+      {
+        "requestSha256": "35c9790ddd2ba338b2e852bb9b5a62a93e6e6fc139643d52e4f7322a29f27283",
+        "responseSha256": "879f2799d5a7c8ce95a2aec249c311a3811e9e7251c6bdfa164bacef9f73912b",
+        "responseId": "resp_05f5004e2aa4f3f8016afdba84e28087d2be69e2679382e6e4",
+        "httpStatus": 200,
+        "inputTokens": 277,
+        "outputTokens": 21,
+        "outputCap": 384,
+        "goal": "Verify that a primary action can be reached from an alternate route and observe a visible outcome.",
+        "path": "/",
+        "snapshotSha256": "25f9c78257dbfa4628ff95c213eed04664787e33fba3d0ea0d4dab356dc6c6cd",
+        "history": [],
+        "coverage": [],
+        "replay": {
+          "id": "resp_05f5004e2aa4f3f8016afdba84e28087d2be69e2679382e6e4",
+          "model": "gpt-6.2-sol",
+          "status": "completed",
+          "output": [
+            {
+              "type": "message",
+              "content": [
+                {
+                  "type": "output_text",
+                  "text": "{\"action\":\"click\",\"role\":\"link\",\"name\":\"Browse collections\"}"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "requestSha256": "12fb33e70bb3e9802660a4a9e97485bf1ae132fa80ef0cd86394a072dc690f7d",
+        "responseSha256": "7bf408b7342f58c41eda5c95ca1d7af6b9ffaa5615bd8dafb018c9f568fddb66",
+        "responseId": "resp_00cebc56b0f65dda016afdba84e24487d2963f9f71f53f0c76",
+        "httpStatus": 200,
+        "inputTokens": 275,
+        "outputTokens": 27,
+        "outputCap": 384,
+        "goal": "Verify a distinctive search, filter, select or content interaction and observe its outcome.",
+        "path": "/",
+        "snapshotSha256": "25f9c78257dbfa4628ff95c213eed04664787e33fba3d0ea0d4dab356dc6c6cd",
+        "history": [],
+        "coverage": [],
+        "replay": {
+          "id": "resp_00cebc56b0f65dda016afdba84e24487d2963f9f71f53f0c76",
+          "model": "gpt-6.2-sol",
+          "status": "completed",
+          "output": [
+            {
+              "type": "message",
+              "content": [
+                {
+                  "type": "output_text",
+                  "text": "{\"action\":\"fill\",\"role\":\"searchbox\",\"name\":\"Collection query\",\"value\":\"Cobalt\"}"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "requestSha256": "16edef978dfacb1b29a7b7b757cd26a18cc4cc806105aa9caa3ea01043084173",
+        "responseSha256": "dcbfbdeac0159cd7ace68bec9de867767681bfcf929b92b326e8bf06ef49a220",
+        "responseId": "resp_06644ed2e0e63518016afdba84e6d487d293dcc7b438abbe85",
+        "httpStatus": 200,
+        "inputTokens": 268,
+        "outputTokens": 21,
+        "outputCap": 384,
+        "goal": "Verify one primary navigation journey and its destination.",
+        "path": "/",
+        "snapshotSha256": "25f9c78257dbfa4628ff95c213eed04664787e33fba3d0ea0d4dab356dc6c6cd",
+        "history": [],
+        "coverage": [],
+        "replay": {
+          "id": "resp_06644ed2e0e63518016afdba84e6d487d293dcc7b438abbe85",
+          "model": "gpt-6.2-sol",
+          "status": "completed",
+          "output": [
+            {
+              "type": "message",
+              "content": [
+                {
+                  "type": "output_text",
+                  "text": "{\"action\":\"click\",\"role\":\"link\",\"name\":\"Browse collections\"}"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "requestSha256": "d27b2d2eb500ee61438ced658fb70179382b2593a3d21b6bfecb43792b0ee733",
+        "responseSha256": "f8e6a948b429480d6deb85584a700bdb5ed3e9dbea55daa67c2bf41da77f83f9",
+        "responseId": "resp_08714b4923254863016afdba879f9887d2af1c4babd7b41c0c",
+        "httpStatus": 200,
+        "inputTokens": 284,
+        "outputTokens": 24,
+        "outputCap": 384,
+        "goal": "Verify one primary navigation journey and its destination.",
+        "path": "/collections",
+        "snapshotSha256": "4b64ce662b92b69f012a77cda2fcf31d1ea00fb6be452bd215904deca82a604b",
+        "history": [
+          {
+            "action": "click",
+            "role": "link",
+            "name": "Browse collections"
+          }
+        ],
+        "coverage": [],
+        "replay": {
+          "id": "resp_08714b4923254863016afdba879f9887d2af1c4babd7b41c0c",
+          "model": "gpt-6.2-sol",
+          "status": "completed",
+          "output": [
+            {
+              "type": "message",
+              "content": [
+                {
+                  "type": "output_text",
+                  "text": "{\"action\":\"assert-visible\",\"role\":\"heading\",\"name\":\"Cedar Atlas collections\"}"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "requestSha256": "ebf12a4084bc18a0fbd51877234658a6cf8fd7b1a242fbebe627b0588cde219e",
+        "responseSha256": "44219841fff66b004fb84593eccc6dd0023fe2a05811ae9e5c99b3bfc0445e57",
+        "responseId": "resp_0e9022f2f85cd464016afdba879f3087d2b9b159061f073ab6",
+        "httpStatus": 200,
+        "inputTokens": 299,
+        "outputTokens": 21,
+        "outputCap": 384,
+        "goal": "Verify a distinctive search, filter, select or content interaction and observe its outcome.",
+        "path": "/",
+        "snapshotSha256": "2ec31932a32f81b1e15bfe5398353054772d382c849d2ffcc2b2d9c5b043b2ca",
+        "history": [
+          {
+            "action": "fill",
+            "role": "searchbox",
+            "name": "Collection query",
+            "value": "Cobalt"
+          }
+        ],
+        "coverage": [],
+        "replay": {
+          "id": "resp_0e9022f2f85cd464016afdba879f3087d2b9b159061f073ab6",
+          "model": "gpt-6.2-sol",
+          "status": "completed",
+          "output": [
+            {
+              "type": "message",
+              "content": [
+                {
+                  "type": "output_text",
+                  "text": "{\"action\":\"click\",\"role\":\"button\",\"name\":\"Find collection\"}"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "requestSha256": "d63c2fb3ddcab937ea6a82b9eae99c304a35dc7a7fb3e1f0dff468894a6a7c6c",
+        "responseSha256": "4c459521bfc689b1848e21ae2007b2fbb4cc98ef5634da78bd5bee658741950c",
+        "responseId": "resp_02f0e13c200c57f1016afdba879f7c87d289a4ad87d9a696a3",
+        "httpStatus": 200,
+        "inputTokens": 293,
+        "outputTokens": 23,
+        "outputCap": 384,
+        "goal": "Verify that a primary action can be reached from an alternate route and observe a visible outcome.",
+        "path": "/collections",
+        "snapshotSha256": "4b64ce662b92b69f012a77cda2fcf31d1ea00fb6be452bd215904deca82a604b",
+        "history": [
+          {
+            "action": "click",
+            "role": "link",
+            "name": "Browse collections"
+          }
+        ],
+        "coverage": [],
+        "replay": {
+          "id": "resp_02f0e13c200c57f1016afdba879f7c87d289a4ad87d9a696a3",
+          "model": "gpt-6.2-sol",
+          "status": "completed",
+          "output": [
+            {
+              "type": "message",
+              "content": [
+                {
+                  "type": "output_text",
+                  "text": "{\"action\":\"click\",\"role\":\"link\",\"name\":\"Plan a fictional visit\"}"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "requestSha256": "24eea68c15462b531cd3fd088088e3a2257c58542608a942832d5a66a8a30f6c",
+        "responseSha256": "a9e9e50c6705de999f842da957729eb329bf59b2b774b778d58f4816b73fc023",
+        "responseId": "resp_0bccb6f1d5584ec6016afdba8a72e887d291fd175014db94d5",
+        "httpStatus": 200,
+        "inputTokens": 300,
+        "outputTokens": 45,
+        "outputCap": 384,
+        "goal": "Verify one primary navigation journey and its destination.",
+        "path": "/collections",
+        "snapshotSha256": "4b64ce662b92b69f012a77cda2fcf31d1ea00fb6be452bd215904deca82a604b",
+        "history": [
+          {
+            "action": "click",
+            "role": "link",
+            "name": "Browse collections"
+          },
+          {
+            "action": "assert-visible",
+            "role": "heading",
+            "name": "Cedar Atlas collections"
+          }
+        ],
+        "coverage": [],
+        "replay": {
+          "id": "resp_0bccb6f1d5584ec6016afdba8a72e887d291fd175014db94d5",
+          "model": "gpt-6.2-sol",
+          "status": "completed",
+          "output": [
+            {
+              "type": "message",
+              "content": [
+                {
+                  "type": "output_text",
+                  "text": "{\"finish\":true}"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "requestSha256": "62468345f179ab059d30d2363703ecdc3356d0dfc4884fc1deeb71f0136f1fb6",
+        "responseSha256": "2003ae91cc374e4d301af179a7d5f4c79add28cf524275e44873d325ebfd23ea",
+        "responseId": "resp_0c21a67fc56dfd50016afdba8a730087d28384ae11c102d894",
+        "httpStatus": 200,
+        "inputTokens": 284,
+        "outputTokens": 24,
+        "outputCap": 384,
+        "goal": "Verify that a primary action can be reached from an alternate route and observe a visible outcome.",
+        "path": "/visit",
+        "snapshotSha256": "dcc26f5f738ce74fd1727b4cea17d8fdd510b6c72050a3f4ad50db5814bbf5f2",
+        "history": [
+          {
+            "action": "click",
+            "role": "link",
+            "name": "Browse collections"
+          },
+          {
+            "action": "click",
+            "role": "link",
+            "name": "Plan a fictional visit"
+          }
+        ],
+        "coverage": [],
+        "replay": {
+          "id": "resp_0c21a67fc56dfd50016afdba8a730087d28384ae11c102d894",
+          "model": "gpt-6.2-sol",
+          "status": "completed",
+          "output": [
+            {
+              "type": "message",
+              "content": [
+                {
+                  "type": "output_text",
+                  "text": "{\"action\":\"assert-visible\",\"role\":\"heading\",\"name\":\"Visit the Cedar Atlas\"}"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "requestSha256": "901ea75414e7275db1baa63a87f73b4fbbe599dad98071821c2321c0659ad1f9",
+        "responseSha256": "d1193400c6b7e3b7933a863527119dd9fb44c639b06625409e3aa69b487045f3",
+        "responseId": "resp_069b221ee5362fae016afdba8a93a087d28a8f07428b6fffb6",
+        "httpStatus": 200,
+        "inputTokens": 309,
+        "outputTokens": 21,
+        "outputCap": 384,
+        "goal": "Verify a distinctive search, filter, select or content interaction and observe its outcome.",
+        "path": "/",
+        "snapshotSha256": "12047e96150d08086557b073b7d89e31ba6062d9d92770a305defcb7833b2ee0",
+        "history": [
+          {
+            "action": "fill",
+            "role": "searchbox",
+            "name": "Collection query",
+            "value": "Cobalt"
+          },
+          {
+            "action": "click",
+            "role": "button",
+            "name": "Find collection"
+          }
+        ],
+        "coverage": [],
+        "replay": {
+          "id": "resp_069b221ee5362fae016afdba8a93a087d28a8f07428b6fffb6",
+          "model": "gpt-6.2-sol",
+          "status": "completed",
+          "output": [
+            {
+              "type": "message",
+              "content": [
+                {
+                  "type": "output_text",
+                  "text": "{\"action\":\"assert-text\",\"text\":\"Search matches for Cobalt\"}"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "requestSha256": "fc15ea0d401f01cab0c374f8cce268341d9d97c5eb010eabb9577774a56930e1",
+        "responseSha256": "068a39d7f7325ba809807cd4126cddfbc3f888cd72188881cbe87f4cefc52bdb",
+        "responseId": "resp_0f9fa65745cd1036016afdba8cda3c87d2b1ce42fa1bb1be47",
+        "httpStatus": 200,
+        "inputTokens": 300,
+        "outputTokens": 12,
+        "outputCap": 384,
+        "goal": "Verify that a primary action can be reached from an alternate route and observe a visible outcome.",
+        "path": "/visit",
+        "snapshotSha256": "dcc26f5f738ce74fd1727b4cea17d8fdd510b6c72050a3f4ad50db5814bbf5f2",
+        "history": [
+          {
+            "action": "click",
+            "role": "link",
+            "name": "Browse collections"
+          },
+          {
+            "action": "click",
+            "role": "link",
+            "name": "Plan a fictional visit"
+          },
+          {
+            "action": "assert-visible",
+            "role": "heading",
+            "name": "Visit the Cedar Atlas"
+          }
+        ],
+        "coverage": [],
+        "replay": {
+          "id": "resp_0f9fa65745cd1036016afdba8cda3c87d2b1ce42fa1bb1be47",
+          "model": "gpt-6.2-sol",
+          "status": "completed",
+          "output": [
+            {
+              "type": "message",
+              "content": [
+                {
+                  "type": "output_text",
+                  "text": "{\"finish\":true}"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "requestSha256": "8789dccf4c922703c730d44e1b121007729babe4f8c2e2682c4db9a9ae259696",
+        "responseSha256": "6d207f75d07be4cd685ebec1abd0b8b0578e1e94869aec2bf92211c912c487fb",
+        "responseId": "resp_003e68f9397674ef016afdba8cecd887d2a352392971c97cb9",
+        "httpStatus": 200,
+        "inputTokens": 322,
+        "outputTokens": 12,
+        "outputCap": 384,
+        "goal": "Verify a distinctive search, filter, select or content interaction and observe its outcome.",
+        "path": "/",
+        "snapshotSha256": "12047e96150d08086557b073b7d89e31ba6062d9d92770a305defcb7833b2ee0",
+        "history": [
+          {
+            "action": "fill",
+            "role": "searchbox",
+            "name": "Collection query",
+            "value": "Cobalt"
+          },
+          {
+            "action": "click",
+            "role": "button",
+            "name": "Find collection"
+          },
+          {
+            "action": "assert-text",
+            "text": "Search matches for Cobalt"
+          }
+        ],
+        "coverage": [],
+        "replay": {
+          "id": "resp_003e68f9397674ef016afdba8cecd887d2a352392971c97cb9",
+          "model": "gpt-6.2-sol",
+          "status": "completed",
+          "output": [
+            {
+              "type": "message",
+              "content": [
+                {
+                  "type": "output_text",
+                  "text": "{\"finish\":true}"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "offline": {
+    "exactRequestsMatched": 11,
+    "networkRequests": 0,
+    "reproducedDrafts": 3,
+    "reproducedReviewAndReplay": true
+  },
+  "safari": {
+    "sourceSha256": "c815b6253be12f91aa490a4a6ceb0c77d2056cafb9a0a6ac68c0c257979b5d1f",
+    "inlineSha256": "f594f671e2cf6458c7f11a2ffd9b5611e0bcf37653b931bd1fb34799d6e611d6",
+    "caseCount": 5,
+    "nativeDom": true,
+    "modelRequests": 0,
+    "testTabClosed": true,
+    "comparison": "Inline exact QA module with export declarations removed. A fixture adapter supplies native HTML navigation, search input, clicks, browser form submit and visible assertions.",
+    "results": [
+      {
+        "case": "Primary navigation",
+        "passed": true,
+        "checkedSteps": 2
+      },
+      {
+        "case": "Collection search",
+        "passed": true,
+        "checkedSteps": 3
+      },
+      {
+        "case": "Alternate visit route",
+        "passed": true,
+        "checkedSteps": 3
+      },
+      {
+        "case": "Edited stored search",
+        "passed": true,
+        "checkedSteps": 3
+      },
+      {
+        "case": "Intentionally wrong search result",
+        "passed": false,
+        "failedStep": 3,
+        "action": "assert-text"
+      }
+    ],
+    "counts": {
+      "contexts": 5,
+      "released": 5,
+      "searchInputs": 3,
+      "submits": 3,
+      "collections": 2,
+      "visits": 1
+    }
+  },
+  "playwright": {
+    "version": "1.65.1",
+    "requiredChromiumRevision": 1255,
+    "requiredExecutableAvailable": false,
+    "cachedHeadlessShellRevision": 1243,
+    "chromiumSandbox": true,
+    "exitSignal": "SIGTRAP",
+    "error": "sandbox_parameters_mac.mm:87 Input/output error (5)",
+    "reachedPage": false,
+    "profileRemoved": true
+  },
+  "sourceSha256": {
+    "src/qa.mjs": "c815b6253be12f91aa490a4a6ceb0c77d2056cafb9a0a6ac68c0c257979b5d1f",
+    "src/app.mjs": "4bf47caef388b8f4ed2aa8e228a6a57e14d09096b94af806140cd06bf3c02231",
+    "server.mjs": "85e966e5dca4a4c6f6e2e143ecb16b99115efed133b5abbf3ac1004a1230ab8c",
+    "test/trajectory.test.mjs": "8d0e0eec3b8fbae7721137ddb63d8a3f77fb35a5e730bb442188fa7d91a6607c"
+  },
+  "fixtureSha256": {
+    "run.mjs": "7ac829ba7823a563b1d75ba32b9b2bb3ce0994b2445cce2d13762fea3f62b434",
+    "dispatch.py": "f854788dedf2208be4ac73a28d56e98caa4bf3558fbd84879b239980ed4b79b4",
+    "fixture.mjs": "bc8557973b03ce8fc906d758bf7ed8902b7624480a35aaf4d79744d7bdd3e916",
+    "build-safari.mjs": "bf7b0079c1e22d54dce021702573ed501d739b628c317e7d20510e629b2362b7",
+    "safari.js": "a223d444818f7d07d071660244dfa38226d8b2fb4e5327445280dade237b8f39"
+  },
+  "testsPassed": 9,
+  "storageGuard": {
+    "freeGiB": 15.5,
+    "requiredGiB": 34,
+    "standingLabException": true,
+    "scratchBytesBeforeRemoval": 138647,
+    "scratchRemoved": true
+  }
+}

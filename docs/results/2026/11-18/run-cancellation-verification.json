@@ -1,0 +1,25 @@
+{
+  "schema": "gen-3660-browser-run-cancellation-verification-v1",
+  "date": "2026-11-18",
+  "sourceSha256": {
+    "src/app.mjs": "c56cf0cbea963e3d460a827378199ce8fcb5d240b2f9fa79f79fafc923ead4dc",
+    "src/qa.mjs": "7c993f21af7c3f473eddaccf7ce3b0f2bbfeab5ab09ab5deb5d732134077ab03",
+    "test/trajectory.test.mjs": "925aaabe853064001052ae692abc45e1624bd6d3453985652fa25f90459a062f"
+  },
+  "scope": "Actual Node HTTP parser and request handler over an in-memory connection, with an instrumented browser and simulated model transport",
+  "checks": {
+    "automatedTestsPassed": 13,
+    "syntaxChecksPassed": 3,
+    "pendingModelRequestsAborted": 3,
+    "discoveryContextsClosed": 3,
+    "browsersClosedBeforeNextRun": 1,
+    "responseBytesAfterDisconnect": 0,
+    "draftsAfterDisconnect": 0,
+    "nextRunStatus": 200,
+    "contextClosesDuringPendingReplay": 1,
+    "liveProviderCalls": 0
+  },
+  "remainingVerification": [
+    "Playwright launch and discovery on an approved staging target"
+  ]
+}

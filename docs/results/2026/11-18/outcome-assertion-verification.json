@@ -1,0 +1,38 @@
+{
+  "schema": "gen-3660-browser-outcome-assertion-verification-v1",
+  "date": "2026-11-18",
+  "sourceSha256": {
+    "src/qa.mjs": "99fd23626677d29630bfd18e0281093ce0c08458a2f237b67f74790dd3de0908",
+    "test/trajectory.test.mjs": "9001a4648c78117aca8cfcfa81bb398ecd5698980c62940f7f15c8609ee04310"
+  },
+  "regression": {
+    "priorImplementation": "Accepted a finish after the search despite the only assertion preceding the interaction",
+    "incompleteDiscoveryProposals": 12,
+    "incompleteDiscoveryDrafts": 0,
+    "correctedDiscoveryProposals": 6,
+    "correctedDiscoveryDrafts": 1,
+    "freshReplayAndStoragePassed": true,
+    "storedReplaySteps": 4,
+    "addedModelCallsAfterDiscovery": 0,
+    "contextsClosed": 5,
+    "readOnlyDiscoveryPassed": true,
+    "legacyTrajectoryReplayPassed": true,
+    "archivedLiveDraftsEndingInAssertion": 3
+  },
+  "checks": {
+    "automatedTestsPassed": 14,
+    "syntaxChecksPassed": 2,
+    "fixture": "Actual request handler and model chooser with simulated browser and provider transport",
+    "liveProviderRequests": 0,
+    "loopbackBind": "EPERM",
+    "sandboxedChrome": "SIGABRT before opening a page"
+  },
+  "storage": {
+    "freeGiBAtPreflight": 15.2,
+    "requiredGiBAtPreflight": 30.0,
+    "standingException": "../../../../../lab/docs/runbooks/lab-storage-exceptions.md",
+    "requestHandlerFixtureBytesBeforeTeardown": 658,
+    "scratchRemoved": true
+  },
+  "remainingVerification": ["Playwright launch and discovery on an approved staging target"]
+}

@@ -1,0 +1,35 @@
+{
+  "schema": "gen-3660-browser-qa-visible-text-v1",
+  "date": "2026-11-19",
+  "testsPassed": 24,
+  "syntaxChecksPassed": 2,
+  "scope": "Browser QA discovery and replay with instrumented Playwright locators and a scripted page rerender.",
+  "regression": {
+    "originalReplayWithHiddenFirstMatch": {"passed": false, "failedStep": 1, "action": "assert-text"},
+    "visibleExactMatchAfterRerender": {"passed": true, "checkedSteps": 1},
+    "discoveryAndFreshReplayPassed": true,
+    "hiddenExactMatchAndVisiblePartialMatch": {"passed": false, "failedStep": 1, "action": "assert-text"},
+    "fixtureContextsOpenedAndClosed": 4
+  },
+  "sourceSha256": {
+    "src/qa.mjs": "3cab2d43363221e9f6004147b3a9f83ab275484dbc2c3fda6707c84fd0d0071c",
+    "test/trajectory.test.mjs": "dc212726c1269180e2030ec6a36cefa05c2e1f3ac195cf862baf58744edab957",
+    "package-lock.json": "95979c606d715aabd90cfd582f71d8f5850e8dc093981c764504c1e280967895"
+  },
+  "nativeBrowserAttempt": {
+    "sandboxedChromeLaunch": "SIGABRT before a page opened",
+    "loopbackListener": "EPERM",
+    "fixtureFileObservation": "Chrome and Safari displayed the local fixture title. No completed selector result was observable.",
+    "nativeResultVerified": false,
+    "fixtureSha256": "459c2c11e2b686629a265a099526656d4aea2612c8242f6c3f3882eb14e646fa",
+    "playwrightSelectorEngineSha256": "7fee038c02adcfa8985da14dbbe8e39f4c3c6af72d7c0cf23f3842c06d6bf92f"
+  },
+  "storage": {
+    "preflightFreeGiB": 14.3,
+    "preflightRequiredGiB": 30.0,
+    "scope": "Existing dependencies and three disposable HTML files, removed after the native probe.",
+    "standingException": "../../../../../lab/docs/runbooks/lab-storage-exceptions.md"
+  },
+  "externalProviderRequests": 0,
+  "remainingVerification": ["Native Playwright discovery and stored replay against an approved staging origin"]
+}

@@ -1,0 +1,45 @@
+{
+  "schema": "gen-3660-browser-qa-collection-filter-v1",
+  "date": "2026-11-18",
+  "sourceSha256": {
+    "src/qa.mjs": "c2d57717f958e5b1fad2ca3f85c9e937202b3509dd91766e9d66b28dad5715c1",
+    "test/trajectory.test.mjs": "fc91936a7e3a9d5517d7f0e6ea84940a018b0d53337532427fa7cc63c4891cb8"
+  },
+  "automatedTestsPassed": 10,
+  "safari": {
+    "fixtureSha256": "9425104c7219962e899e837a15f3ca76c5cdf5314baea3dcbddd76280b0465fc",
+    "fixtureBytes": 15906,
+    "sourceComparison": "Current trajectory module with export keywords removed for the inline script",
+    "browserAdapter": "Native HTML select element with a timed state update and simulated URL waiter",
+    "results": [
+      "Discovery passed and fresh replay verified the draft",
+      "Stored replay passed all three steps with zero new proposals",
+      "Wrong destination rejected at step 2",
+      "Four native selections, four delayed waits, four contexts closed"
+    ],
+    "networkPolicy": "Fixture content security policy blocked network requests",
+    "tabClosed": true
+  },
+  "playwright": {
+    "version": "1.65.1",
+    "executable": "Installed Google Chrome",
+    "launch": false,
+    "sandboxEnabled": true,
+    "sandboxSetupFailure": false,
+    "signal": "SIGABRT",
+    "error": "browserType.launch: Target page, context or browser has been closed",
+    "reachedPage": false,
+    "profileRemoved": true
+  },
+  "storage": {
+    "freeGiB": 16.8,
+    "requiredGiB": 34.0,
+    "standingException": "../lab/docs/runbooks/lab-storage-exceptions.md",
+    "scratchBytesBeforeRemoval": 16109,
+    "scratchRemoved": true
+  },
+  "pendingVerification": [
+    "Playwright browser launch and an approved staging target",
+    "Live model discovery of a native filter"
+  ]
+}
